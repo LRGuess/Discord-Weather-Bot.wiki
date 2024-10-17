@@ -8,7 +8,7 @@ There are 4 types of errors, **Command Errors**, **External errors**, **Database
 These Errors are uncommon errors that may occur when attempting to use a command. They usually occur when the OpenWeathermapAPI response does not return a successful (200) header, and therefore is probably not a problem with the bot and likely not caused by the user.
 If any of these errors occur please join the [discord](https://discord.gg/ZxgqU6MhTT) and create a bug report.
 
-### MOST OF THESE ERRORS ARE CAUSED BY SETTING AN INVALID LOCATION. PLEASE ENTER A VALID LOCATION AND CHECK FOR TYPOS!
+**MOST OF THESE ERRORS ARE CAUSED BY SETTING AN INVALID LOCATION. PLEASE ENTER A VALID LOCATION AND CHECK FOR TYPOS!**
 
 ### - 101 ![Static Badge](https://img.shields.io/badge/Rare-9300ad)
 Error Fetching the weather using `/weather`
