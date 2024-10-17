@@ -1,4 +1,4 @@
-# Error Codes
+
 On occasion, errors may pop up when using the weatherbot. Here is a full list of possible errors, their rarity, and an explanation!
 
 There are 4 types of errors, **Command Errors**, **External errors**, **Database Errors**, and finally **Usage Errors**. They are gone through detail in each section!
