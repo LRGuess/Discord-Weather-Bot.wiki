@@ -55,6 +55,9 @@ This error can occur when the API response is not 200 and therefore the bot cann
 Error fetching 30 day forecast for the `/30dayforecast` command
 This error can occur when the API response is not 200 and therefore the bot cannot provide the 30 day forecast for that location. 
 
+### - 112 ![Static Badge](https://img.shields.io/badge/Rare-9300ad)
+Error fetching geocoding information when using `/geocode`
+This error can occur when the API response is not 200 and therefore the bot cannot provide geocoding information for that location.
 
 ## External Errors 
 
