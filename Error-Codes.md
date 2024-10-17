@@ -60,7 +60,7 @@ Error fetching geocoding information when using `/geocode`
 This error can occur when the API response is not 200 and therefore the bot cannot provide geocoding information for that location.
 
 ### - 113 ![Static Badge](https://img.shields.io/badge/Rare-9300ad)
-Error fetching hourly forecast for the `hourlyforecast` command
+Error fetching hourly forecast for the `/hourlyforecast` command
 This error can occur when the API response is not 200 and therefore the bot cannot provide the hourly forecast for that location. 
 
 ## External Errors 
