@@ -1,1 +1,1 @@
-Test
+Please check the above resources to find info about the Weatherbot!
