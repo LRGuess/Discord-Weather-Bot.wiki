@@ -1,9 +1,90 @@
 This is an explanation of all of the iterations the weather bot has gone through and the main points for all of them.
 
+To read this section:
+- Bullet points represent the additions to the bot that occurred on that commit / day.  
+
+> ▶ These are commits, usually to display the order the changes took place.  
+Example:  
+> ▶ Explanation for commit 1  
+> ▶ Explanation for commit 2   
+> ▶ Explanation for commit 3  
+
 ## Version 2.5.0 - "The Classic"
 
 ![Static Badge](https://img.shields.io/badge/V%202.5-4f0094) ![Static Badge](https://img.shields.io/badge/Unsupported-a60008)
 
 ![Static Badge](https://img.shields.io/badge/Nov_15,_2023-c75a00) - ![Static Badge](https://img.shields.io/badge/Apr_2nd,_2024-c75a00)
 
-Version 2.5.0, also known as "The Classic" is the oldest version of the Weather Bot, and has lost support permanently. This version was the very first version of weatherbot, with very basic functionality and barley any support. It used very old versions of dependencies, and was not very usable. Support for Version 2.5.0 ended in April of 2024, and development for a more modernized version of command usage started in 
+[Version 2.5.0](https://github.com/LRGuess/Discord-Weather-Bot/tree/Version-2.5.0-TheClassic), also known as "The Classic" is the oldest version of the Weather Bot, and has lost support permanently. This version was the very first version of weatherbot, with very basic functionality and barley any support. It used very old versions of dependencies, and was not very usable. Support for Version 2.5.0 ended in April of 2024, and development for a more modernized version of command usage started on April 6th, 2024. We will go through the [commits](https://github.com/LRGuess/Discord-Weather-Bot/commits/Version-2.5.0-TheClassic/) and capabilities of this version below.
+
+***
+
+
+### Nov 15, 2023
+![Static Badge](https://img.shields.io/badge/c18fed6-008dce)
+
+[c18fed6](https://github.com/LRGuess/Discord-Weather-Bot/commit/c18fed69f33aa8c6cca4c552f481d1021b34b8d2) is the very first commit to the weatherbot project, and contained barebone functionality to the weatherbot. 
+At this stage, the bot could: 
+- Send the weather, wind, humidity, alerts, and sun times.
+- It could send daily updates.
+- Had very basic database, dictionary, to store user units, location, and daily updates.
+- Set location, unit, and info command. 
+- Format command did nothing
+
+The bot used command prefixes, not application commands, so lacked a lot of user friendliness. The Discord token and API keys were also hard coded, providing a lot of security vulnerabilities.  
+The current form of storing data is very bad, as every time the python script would get stopped and re-run all the data would get lost.  
+
+Commits:  
+> ▶ Added initial main.py
+
+***
+
+### Nov 17, 2023
+![Static Badge](https://img.shields.io/badge/19a659c-008dce) ![Static Badge](https://img.shields.io/badge/f8d6db5-008dce) ![Static Badge](https://img.shields.io/badge/d202c99-008dce) ![Static Badge](https://img.shields.io/badge/eaf75a0-008dce) ![Static Badge](https://img.shields.io/badge/818039a-008dce)
+
+This series of commits were committed to fixing the hard coded secrets, moving them to two separate txt files. This will be moved to an env in the future, but is done like this for now.
+
+- Removed Hard-Coded secrets
+- Created txt's for the secrets
+- Created a .gitignore for the whole repo
+
+Commits:  
+> ▶ Created two txt files for secrets and added reading capabilities to the bot script.   
+> ▶ Added .gitignore in relation.   
+> ▶ Deleted API txt from repo  
+> ▶ Deleted Token txt from repo  
+> ▶ Moved .gitignore to globalize it  
+
+***
+
+### Nov 19, 2023
+![Static Badge](https://img.shields.io/badge/462261d-008dce) ![Static Badge](https://img.shields.io/badge/d49e3a5-008dce)
+
+Commit [462261d](https://github.com/LRGuess/Discord-Weather-Bot/commit/462261dd4840522ef57d99e2c45ce69031391034) and [d49e3a5](https://github.com/LRGuess/Discord-Weather-Bot/commit/462261dd4840522ef57d99e2c45ce69031391034) provide two small additions to the bot code:
+- Adding Licence
+- Adding the Profile Icon to the repository
+
+The licence was injected into the top of the python script to prevent misuse of the bot code. The profile icon was added to prevent loss of the file.
+
+Commits:  
+> ▶ Add Licence  
+> ▶ Add Icon  
+
+***
+
+### Nov 20, 2023
+![Static Badge](https://img.shields.io/badge/16f4624-008dce) ![Static Badge](https://img.shields.io/badge/9e76f1b-008dce) ![Static Badge](https://img.shields.io/badge/8f316b9-008dce) ![Static Badge](https://img.shields.io/badge/b77e8c7-008dce) ![Static Badge](https://img.shields.io/badge/2d29c3f-008dce)
+
+The Nov 20 commits were a series of commits making the repo more community friendly and adding GitHub workflow files in an attempt to run the bot through that (it did not work lol)
+
+- Created README
+- Added licence and website link to README
+- Added and modified GitHub workflow files
+
+Please note that the bot does not run on GitHub workflows, and that this was a failed attempt at hosting the bot. 
+
+> ▶ Added a single empty line ( ¯\_(ツ)_/¯ )  
+> ▶ Created the README with licence  
+> ▶ Added a link to the website in the README  
+> ▶ Created GitHub workflow yml file  
+> ▶ Updated the workflow yml file  
