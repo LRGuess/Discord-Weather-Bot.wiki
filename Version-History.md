@@ -170,22 +170,28 @@ Workspace:
 SlashUpdate.py (newly created):  
 - Removed the use of cogs to register commands as it was old way to do it and the need for cogs in newer versions is no longer required
 - Converted the bot to a proper command tree to accommodate newer versions. 
-- Fixed bug with missing ': str' at the end of string parameters in commands.  
+- Fixed bug with missing `: str` at the end of string parameters in commands.  
 - Fixed bug with sending a daily update to DM's 
-- Implemented 'ctx.followup.send' instead of 'ctx.send' to accommodate newer versions. 
+- Implemented `ctx.followup.send` instead of `ctx.send` to accommodate newer versions. 
 
-In the series of commits, we tried to use 'ctx.repond' at one point but this did not work, and was fixed in the very last commit of the day.
+In the series of commits, we tried to use `ctx.repond` at one point but this did not work, and was fixed in the very last commit of the day.
 
 Commits:  
 > ▶ Modified workspace Settings.JSON  
 > ▶ Made a new file (slashUpdates) to develop slash commands separately.  
-slashUpdates.py   
+
+**slashUpdates.py** 
+  
 > ▶ Removed cog system in slashUpdates.py  
 > ▶ Modified the on_ready event in regrades to removal of cog system  
 > ▶ Implemented a command tree for easier usage and development of bot  
-> ▶ Fixed missing ': str' in the declaration of location parameters in all commands  
-> ▶ Fixed missing ': str' in the declaration of unit and time parameters  
-> ▶  
-> ▶  
-> ▶  
-> ▶  
+> ▶ Fixed missing `: str` in the declaration of location parameters in all commands  
+> ▶ Fixed missing `: str` in the declaration of unit and time parameters  
+> ▶ Fixed missing `: str` in the declaration of format parameter  
+> ▶ Attempted using `ctx.respond`, but does not work. Fixed below  
+> ▶ Small bugfix where we forgot to replace `bot.get_user` with `client.get_user`  
+> ▶ Uses `ctx.followup.send` instead of `ctx.send` or `ctx.respond`. Also made variable nicer and more readable
+
+***
+
+###
