@@ -155,3 +155,37 @@ In this commit, we find out the the package import is wrong for slash commands a
 
 Commits:  
 > ▶ Change to slash command import
+
+***
+
+### March 29th, 2024
+![Static Badge](https://img.shields.io/badge/0189156-008dce) ![Static Badge](https://img.shields.io/badge/90ca1b2-008dce) ![Static Badge](https://img.shields.io/badge/bb1911f-008dce) ![Static Badge](https://img.shields.io/badge/1e7d064-008dce) ![Static Badge](https://img.shields.io/badge/d9523e0-008dce) ![Static Badge](https://img.shields.io/badge/ae869a4-008dce) ![Static Badge](https://img.shields.io/badge/3a3396d-008dce) ![Static Badge](https://img.shields.io/badge/7d35426-008dce) ![Static Badge](https://img.shields.io/badge/08054fa-008dce) ![Static Badge](https://img.shields.io/badge/7349b0f-008dce) ![Static Badge](https://img.shields.io/badge/4315793-008dce) 
+
+Now, this was a plentiful day. Much happened during this series of commits. The biggest thing is that we created another file, separate from main.py, to develop slash commands seperatly from the old code as to not lose progress if something goes wrong.  
+
+Workspace:  
+- Modified Settings.json
+- Removed slash commands import from main.py and created slashUpdate.py
+
+SlashUpdate.py (newly created):  
+- Removed the use of cogs to register commands as it was old way to do it and the need for cogs in newer versions is no longer required
+- Converted the bot to a proper command tree to accommodate newer versions. 
+- Fixed bug with missing ': str' at the end of string parameters in commands.  
+- Fixed bug with sending a daily update to DM's 
+- Implemented 'ctx.followup.send' instead of 'ctx.send' to accommodate newer versions. 
+
+In the series of commits, we tried to use 'ctx.repond' at one point but this did not work, and was fixed in the very last commit of the day.
+
+Commits:  
+> ▶ Modified workspace Settings.JSON  
+> ▶ Made a new file (slashUpdates) to develop slash commands separately.  
+slashUpdates.py   
+> ▶ Removed cog system in slashUpdates.py  
+> ▶ Modified the on_ready event in regrades to removal of cog system  
+> ▶ Implemented a command tree for easier usage and development of bot  
+> ▶ Fixed missing ': str' in the declaration of location parameters in all commands  
+> ▶ Fixed missing ': str' in the declaration of unit and time parameters  
+> ▶  
+> ▶  
+> ▶  
+> ▶  
