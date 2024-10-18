@@ -1,4 +1,5 @@
 This is an explanation of all of the iterations the weather bot has gone through and the main points for all of them.
+Any secrets that are visible in diffs or commits are now invalidated and useless to you if you try to steal them!
 
 To read this section:
 - Bullet points represent the additions to the bot that occurred on that commit / day.  
@@ -73,7 +74,7 @@ Commits:
 ***
 
 ### Nov 20, 2023
-![Static Badge](https://img.shields.io/badge/16f4624-008dce) ![Static Badge](https://img.shields.io/badge/9e76f1b-008dce) ![Static Badge](https://img.shields.io/badge/8f316b9-008dce) ![Static Badge](https://img.shields.io/badge/b77e8c7-008dce) ![Static Badge](https://img.shields.io/badge/2d29c3f-008dce)
+![Static Badge](https://img.shields.io/badge/16f4624-008dce) ![Static Badge](https://img.shields.io/badge/9e76f1b-008dce) ![Static Badge](https://img.shields.io/badge/8f316b9-008dce) ![Static Badge](https://img.shields.io/badge/b77e8c7-008dce) ![Static Badge](https://img.shields.io/badge/2d29c3f-008dce) ![Static Badge](https://img.shields.io/badge/3751335-008dce)
 
 The Nov 20 commits were a series of commits making the repo more community friendly and adding GitHub workflow files in an attempt to run the bot through that (it did not work lol)
 
@@ -83,8 +84,63 @@ The Nov 20 commits were a series of commits making the repo more community frien
 
 Please note that the bot does not run on GitHub workflows, and that this was a failed attempt at hosting the bot. 
 
+Commits:  
 > ▶ Added a single empty line ( ¯\_(ツ)_/¯ )  
 > ▶ Created the README with licence  
 > ▶ Added a link to the website in the README  
 > ▶ Created GitHub workflow yml file  
 > ▶ Updated the workflow yml file  
+> ▶ Changed to python 3.12 for workflow
+
+***
+
+### Nov 28, 2023
+![Static Badge](https://img.shields.io/badge/928c7e8-008dce)
+
+In this small update the secrets were hard-coded back for testing purposes and preparing to move to an env. It as simply easier to change the token constantly as hard coded and then invalidate it later. 
+ 
+- Re Hard-Coded secrets
+
+Commits:  
+> ▶ Removed txt's and hard coded secrets
+
+***
+
+### Dec 8th, 2023
+![Static Badge](https://img.shields.io/badge/f395986-008dce)  
+
+In the first December update, the biggest change was the addition of intents. Intents are used in discord as a sort of permissions modifier, stating what your bot wants to be permitted to do. 
+
+- Changed token
+- Added default discord intents
+
+Commits:  
+> ▶ Added intents and changed token
+
+***
+
+### Dec 24, 2023
+![Static Badge](https://img.shields.io/badge/4481a8c-008dce) 
+
+The Christmas Eve update brought a pretty large change into the bot's code: instead of using regular commands, the commands are registered in a cog. This simply brings greater organization into the bot's backend and makes registering commands a bit better.
+
+- Changed command prefix from '!' to '/'
+- Moved all commands into a cog to load when connecting
+
+Commits:  
+> ▶ Moved commands into cog and changed prefix
+
+***
+
+### Dec 25, 2023
+![Static Badge](https://img.shields.io/badge/041e69c-008dce) 
+
+The Christmas update holds 2 very small changes. It fixes a small bug from the lack of setting the dictionaries in the cog, and adds an import to attempt to start the use of slash commands. 
+
+- Adds import for discord_slash
+- Fixes lack of dictionary setting in the cog
+
+Commits:  
+> ▶ Added slash imports and fixed dictionaries
+
+***
