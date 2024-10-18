@@ -144,3 +144,14 @@ Commits:
 > ▶ Added slash imports and fixed dictionaries
 
 ***
+
+### Dec 26, 2023
+![Static Badge](https://img.shields.io/badge/f590c73-008dce) 
+
+In this commit, we find out the the package import is wrong for slash commands and try to fix it.
+
+- *Attempted* to fix slash commands package import
+- Creation of workspace .vscode settings.json
+
+Commits:  
+> ▶ Change to slash command import
