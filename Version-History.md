@@ -209,11 +209,23 @@ The March 30th commit bomb was a large one, filled mainly with bug fixes for the
 - Moved secrets to a `.env` file
 
 Commits:  
-> ▶ 
-> ▶ 
-> ▶ 
-> ▶ 
-> ▶ 
-> ▶ 
-> ▶ 
-> ▶ 
+> ▶ Changed command prefix to `!` in the original `main.py`  
+> ▶ Fixed a 404 Unknown Webhook error  
+> ▶ Implemented `ctx.followup.send` in command as a fix  
+> ▶ Removed useless test command  
+> ▶ Moved to `ctx.followup.send` in command: `/setlocation`  
+> ▶ Moved to `ctx.followup.send` in command: `/setunit` and acknowledged command with `ctx.response.defer`  
+> ▶ Moved to `ctx.followup.send` in commands: `/wind` and `/dailyupdate`and acknowledged command with `ctx.response.defer`  
+> ▶ Moved to `ctx.followup.send` in command: `/humidity` and acknowledged command with `ctx.response.defer`  
+> ▶ Moved to `ctx.followup.send` in command: `/forecast` and acknowledged command with `ctx.response.defer`, this command still requires work at this stage  
+> ▶ Moved to `ctx.followup.send` in command: `/suntimes` and acknowledged command with `ctx.response.defer`. Note: chagned command name from `/sun` to `/suntimes`  
+> ▶ Moved to `ctx.followup.send` in command: `/alerts` and acknowledged command with `ctx.response.defer`  
+> ▶ Moved to `ctx.followup.send` in command: `/format` and acknowledged command with `ctx.response.defer`  
+> ▶ Moved to `ctx.followup.send` in command: `/about` and acknowledged command with `ctx.response.defer`. Also updated content and changed name from `/weatherbotinfo` to `/about`  
+> ▶ Added `/help` command  
+> ▶ Fixed Deprecated function in `/suntimes`  
+> ▶ Created .env, moved secrets, and updated `.getignore` accordingly
+
+***
+
+###
