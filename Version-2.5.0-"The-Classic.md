@@ -1,3 +1,4 @@
+## How to read
 This is an in-depth explanation for the commits in the Version 2.5.0 "The Classic" branch, explaining bot development from it's beginning until the end of support for this version. 
 
 To read this section:
