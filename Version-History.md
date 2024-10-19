@@ -228,4 +228,17 @@ Commits:
 
 ***
 
-###
+### Apr 2nd, 2024
+![Static Badge](https://img.shields.io/badge/79fdd3a-008dce) ![Static Badge](https://img.shields.io/badge/806a08b-008dce)
+
+This was the very last commits of Version 2.5.0, with one bugfix and a refactoring commit. We fixed an issue with timezones, and made sure to mention the timezone in the `/suntimes` command. 
+
+- Fixed timezone bug and displays timezone to the user
+- Refactored code
+
+In the very last commit, we deleted the `slashUpdate.py` file to move it to a differant branch. The 2.5.0 branch now only contains the old `main.py` code and development for slash commands continued onto the next branch.
+
+> ▶ Fixed timezone bug  
+> ▶ Refactored code to remove `slashUpdate.py`
+
+***
