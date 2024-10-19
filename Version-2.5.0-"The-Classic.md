@@ -1,5 +1,4 @@
-This is an explanation of all of the iterations the weather bot has gone through and the main points for all of them.
-Any secrets that are visible in diffs or commits are now invalidated and useless to you if you try to steal them!
+This is an in-depth explanation for the commits in the Version 2.5.0 "The Classic" branch, explaining bot development from it's beginning until the end of support for this version. 
 
 To read this section:
 - Bullet points represent the additions to the bot that occurred on that commit / day.  
