@@ -194,4 +194,26 @@ Commits:
 
 ***
 
-###
+### March 30, 2024
+![Static Badge](https://img.shields.io/badge/a7a7ba2-008dce) ![Static Badge](https://img.shields.io/badge/1128dc4-008dce) ![Static Badge](https://img.shields.io/badge/5b0319f-008dce) ![Static Badge](https://img.shields.io/badge/946a091-008dce) ![Static Badge](https://img.shields.io/badge/8b1b578-008dce) ![Static Badge](https://img.shields.io/badge/fe802dd-008dce) ![Static Badge](https://img.shields.io/badge/d1c6f59-008dce) ![Static Badge](https://img.shields.io/badge/707cd45-008dce) ![Static Badge](https://img.shields.io/badge/d24188a-008dce) ![Static Badge](https://img.shields.io/badge/aa23b39-008dce) ![Static Badge](https://img.shields.io/badge/46e1742-008dce) ![Static Badge](https://img.shields.io/badge/45a9e6f-008dce) ![Static Badge](https://img.shields.io/badge/889aa6d-008dce) ![Static Badge](https://img.shields.io/badge/6dd6d81-008dce) ![Static Badge](https://img.shields.io/badge/519aca1-008dce) ![Static Badge](https://img.shields.io/badge/72ce17a-008dce)
+
+The March 30th commit bomb was a large one, filled mainly with bug fixes for the slash update version of the bot. This update also finally moved the hard-coded kays to a `.env` file, preventing multiple security vulnerabilities. The main attraction is each command received a bug fix ensuring full functionality and preventing possible errors. 
+
+- Prefix for main.py, (original code) changed back to '!' from '/'
+- Fixed Webhook error
+- Added `ctx.response.defer()` to prevent failed interaction and command stalling
+- Removed useless commands
+- Fixed bugs for all commands
+- Added a help command
+- Fixed deprecated functions
+- Moved secrets to a `.env` file
+
+Commits:  
+> ▶ 
+> ▶ 
+> ▶ 
+> ▶ 
+> ▶ 
+> ▶ 
+> ▶ 
+> ▶ 
