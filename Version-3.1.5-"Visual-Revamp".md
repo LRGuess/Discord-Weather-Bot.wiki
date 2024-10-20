@@ -27,6 +27,8 @@ These two commits were created right after the end of support for V2.5.0, as sup
 
 - `/suntimes` returns time in discord timestamp
 
-Commits:
-> ▶ Added part 1 of converting time of discord timestamp.
-> ▶ Part 2 of converting time to discord timestamp and uses `ctx.response.defer()` to acknowledge the interaction.
+Commits:  
+> ▶ Added part 1 of converting time of discord timestamp.  
+> ▶ Part 2 of converting time to discord timestamp and uses `ctx.response.defer()` to acknowledge the interaction.  
+
+***
