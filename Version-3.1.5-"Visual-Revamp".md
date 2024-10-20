@@ -19,3 +19,14 @@ Example:
 
 ***
 
+### Apr 6, 2024
+
+![Static Badge](https://img.shields.io/badge/264abcb-008dce) ![Static Badge](https://img.shields.io/badge/03d1e55-008dce)
+
+These two commits were created right after the end of support for V2.5.0, as support for this version started. In these commits, we make `/suntimes` look a lot nicer by adding discord timestamps instead of plain text times. This also helps because it adapts the hour the the user's timezone, not just the server timezone.
+
+- `/suntimes` returns time in discord timestamp
+
+Commits:
+> ▶ Added part 1 of converting time of discord timestamp.
+> ▶ Part 2 of converting time to discord timestamp and uses `ctx.response.defer()` to acknowledge the interaction.
